@@ -1,0 +1,23 @@
+## Hi, I'm Yuting Zhou 👋
+
+I'm an MS Computer Science student at **UC San Diego** (expected March 2027), with a BS in Computer Science from **UC Davis**. I work across machine learning and data: LLM pipelines, recommender systems and generative models. I also build data visualizations and web apps.
+
+### Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Generative Recommender System**](https://github.com/Tianerrrrr/Generative-Recommender-System) | TIGER-style generative recommender on Amazon Reviews 2023: Semantic IDs + a Seq2Seq Transformer that generates the next item (Recall@10 0.0594 vs. BPR-MF and Markov Chain), with an uncertainty-based fallback to collaborative filtering. | PyTorch, Transformers |
+| [**LLM RAG & SFT Pipelines**](https://github.com/Tianerrrrr/LLM-RAG-and-SFT-Pipelines) | A RAG system for technical docs (+37.8% retrieval score, 92.8% Recall@5) and LoRA fine-tuning of Qwen3-0.6B for Text-to-SQL schema linking (+25% validation score). | LangChain, Hugging Face, LoRA |
+| [**Generative Music & Visual Analytics**](https://github.com/Tianerrrrr/Generative-Music-and-Visual-Analytics) | Visual analysis of ~200 hours of MAESTRO piano and a 10.9M-parameter Transformer trained from scratch to compose piano MIDI. | PyTorch, Matplotlib |
+| [**Bay View**](https://github.com/Tianerrrrr/BestGroup-CSE291A-CSE194-FA26) | Interactive map of Bay Area housing prices, demographics and tech offices, 2000–2025. [Live demo](https://bay-view.github.io/) | React, D3 |
+| [**Hivemind**](https://github.com/Tianerrrrr/at-protocol-hivemind-project) | Agents that coordinate tasks over the AT Protocol, with an autonomous-taxi demo. Team coordinator; built task-space setup and agent assignment. | TypeScript, AT Protocol |
+
+### Tech
+
+**Languages:** Python, TypeScript / JavaScript, SQL, C, C++, Java  
+**ML & data:** PyTorch, Hugging Face Transformers, LangChain, LoRA, Pandas, Matplotlib  
+**Web & tools:** React, D3, Docker, Kubernetes, Git
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/yuting-zhou0825/)
