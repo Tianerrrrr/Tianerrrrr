@@ -11,6 +11,7 @@ I'm an MS Computer Science student at **UC San Diego** (expected March 2027), wi
 | [**Hivemind**](https://github.com/Tianerrrrr/at-protocol-hivemind-project) | Agents that coordinate tasks over the AT Protocol, with an autonomous-taxi demo. Team coordinator; built task-space setup and agent assignment. | TypeScript, AT Protocol |
 | [**Generative Music & Visual Analytics**](https://github.com/Tianerrrrr/Generative-Music-and-Visual-Analytics) | Visual analysis of ~200 hours of MAESTRO piano and a 10.9M-parameter Transformer trained from scratch to compose piano MIDI. | PyTorch, Matplotlib |
 | [**Generative Recommender System**](https://github.com/Tianerrrrr/Generative-Recommender-System) | TIGER-style generative recommender on Amazon Reviews 2023: Semantic IDs + a Seq2Seq Transformer that generates the next item (Recall@10 0.0594 vs. BPR-MF and Markov Chain), with an uncertainty-based fallback to collaborative filtering. | PyTorch, Transformers |
+| [**PLINK vs GERMLINE**](https://github.com/Tianerrrrr/PLINK-vs-GERMLINE-Relative-Finding) | Comparing two genetic relative-finding tools on 1000 Genomes data: IBD statistics, shared-segment detection, runtime/memory benchmarks and relative classification (PLINK F1 92% / 82%). Led topic selection, dataset curation and preprocessing/QC. | PLINK, GERMLINE, Python |
 
 ### Tech
 
