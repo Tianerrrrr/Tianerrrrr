@@ -1,8 +1,16 @@
-## Hi, I'm Yuting Zhou 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Hi, I'm Yuting Zhou. MS CS at UC San Diego, BS CS at UC Davis. LLMs, recommender systems, generative AI and data viz." width="100%">
+</p>
 
-I'm an MS Computer Science student at **UC San Diego** (expected March 2027), with a BS in Computer Science from **UC Davis**. I work across machine learning and data: LLM pipelines, recommender systems and generative models. I also build data visualizations and web apps.
+<p align="center">📍 San Diego, CA &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/yuting-zhou0825/">LinkedIn</a></p>
 
-### Featured projects
+<img src="assets/h-about.svg" alt="About me" width="100%">
+
+- 🎓 MS Computer Science student at **UC San Diego** (expected March 2027); BS in Computer Science from **UC Davis**
+- 💡 I work across machine learning and data: **LLM pipelines**, **recommender systems** and **generative models**
+- 🎨 I also love building **data visualizations** and **web apps**, and I like my life (and my charts) colorful
+
+<img src="assets/h-projects.svg" alt="Featured projects" width="100%">
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -14,12 +22,12 @@ I'm an MS Computer Science student at **UC San Diego** (expected March 2027), wi
 | [**PLINK vs GERMLINE**](https://github.com/Tianerrrrr/PLINK-vs-GERMLINE-Relative-Finding)<br><sub>Bioinformatics · Genomics</sub> | Comparing two genetic relative-finding tools on 1000 Genomes data: IBD statistics, shared-segment detection, runtime/memory benchmarks and relative classification (PLINK F1 92% / 82%). Led topic selection, dataset curation and preprocessing/QC. | PLINK, GERMLINE, Python |
 | [**Student Academic Performance**](https://github.com/Tianerrrrr/Student-Academic-Performance-Analysis)<br><sub>Machine Learning · Data Analysis</sub> | Which factors drive secondary-school grades: regression, a decision tree and a neural network (~90% accuracy) with drop-column importance. Group leader; ran weekly workshops and edited the final report. | scikit-learn, TensorFlow, R |
 
-### Tech
+<img src="assets/h-tech.svg" alt="Tech" width="100%">
 
-**Languages:** Python, TypeScript / JavaScript, SQL, C, C++, Java  
-**ML & data:** PyTorch, Hugging Face Transformers, LangChain, LoRA, Pandas, Matplotlib  
-**Web & tools:** React, D3, Docker, Kubernetes, Git
+**Languages:** Python · TypeScript / JavaScript · SQL · C · C++ · Java  
+**ML & data:** PyTorch · Hugging Face Transformers · LangChain · LoRA · Pandas · Matplotlib  
+**Web & tools:** React · D3 · Docker · Kubernetes · Git
 
-### Connect
+<img src="assets/h-connect.svg" alt="Connect" width="100%">
 
-[LinkedIn](https://www.linkedin.com/in/yuting-zhou0825/)
+Always happy to chat about ML, data viz or a fun project: find me on [LinkedIn](https://www.linkedin.com/in/yuting-zhou0825/) 🌷
